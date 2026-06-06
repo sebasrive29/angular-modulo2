@@ -1,0 +1,19 @@
+<!-- Navbar de navegación con routerLink -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary px-4">
+  <span class="navbar-brand fw-bold">🅰️ {{ titulo }}</span>
+  <div class="ms-auto d-flex gap-3">
+    <a
+      routerLink="/home"
+      routerLinkActive="text-warning"
+      class="nav-link text-white"
+    >Inicio</a>
+    <a
+      routerLink="/about"
+      routerLinkActive="text-warning"
+      class="nav-link text-white"
+    >Acerca de</a>
+  </div>
+</nav>
+
+<!-- Router Outlet: enrutador raíz de la aplicación - requisito 3 -->
+<router-outlet></router-outlet>
